@@ -1,0 +1,367 @@
+
+/* General Styling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0b12;
+    color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background-color: #0b0b12;
+    border-bottom: 1px solid #27243b;
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    color: #a78bfa;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.navbar .nav-link {
+    color: #c5c3d0;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.navbar .nav-link:hover {
+    color: #a78bfa;
+}
+
+/* Hero Section */
+
+.hero {
+    padding: 110px 20px;
+    background: radial-gradient(
+        ellipse at top,
+        #25163f,
+        #0b0b12 70%
+    );
+}
+
+.intro {
+    color: #a78bfa;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 76px);
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #8b5cf6;
+}
+
+.hero h2 {
+    color: #c4b5fd;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.hero-description {
+    color: #a5a3b5;
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+/* Buttons */
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #8b5cf6;
+    border-color: #8b5cf6;
+}
+
+.btn-primary:hover {
+    background-color: #7c3aed;
+    border-color: #7c3aed;
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px #8b5cf655;
+}
+
+.btn-outline-light:hover {
+    background-color: #c4b5fd;
+    border-color: #c4b5fd;
+    color: #0b0b12;
+}
+
+/* About Me */
+
+.section-space {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.section-label {
+    color: #a78bfa;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.profile-photo {
+    width: 100%;
+    max-width: 360px;
+    border-radius: 20px;
+    border: 1px solid #8b5cf6;
+    box-shadow: 0 0 40px #8b5cf625;
+}
+
+#about h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+#about p {
+    color: #b8b6c8;
+}
+
+#about .section-label {
+    color: #a78bfa;
+}
+
+strong, em, u {
+    color: #c4b5fd;
+}
+
+/* Technical Skills */
+
+.section-description {
+    color: #a5a3b5;
+}
+
+.skill-card {
+    background: linear-gradient(
+        145deg, #1c192b, #14141f
+    );
+    border: 1px solid #302943;
+    border-radius: 16px;
+    padding: 30px;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+    box-shadow: 0 10px 30px #8b5cf620;
+}
+
+.skill-number {
+    color: #a78bfa;
+    font-size: 32px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.skill-card ul {
+    padding-left: 20px;
+    color: #b8b6c8;
+}
+
+.skill-card li {
+    margin-bottom: 8px;
+}
+
+.skill-card li::marker {
+    color: #a78bfa;
+}
+
+/* Rotating Technology Globe */
+
+#tech-globe {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 420px;
+    margin: 20px auto;
+    overflow: hidden;
+    cursor: grab;
+    background: radial-gradient(
+        circle,
+        rgba(139, 92, 246, 0.12),
+        transparent 70%
+    );
+}
+
+.tech-icon {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 80px;
+    pointer-events: none;
+    will-change: transform;
+}
+
+.tech-icon img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.tech-icon span {
+    font-size: 11px;
+    color: #cbd5e1;
+    text-align: center;
+}
+
+.tech-symbol {
+    font-size: 25px;
+    font-weight: 700;
+    color: #a78bfa;
+}
+
+.globe-caption {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.skill-card {
+    height: 100%;
+}
+
+@media (max-width: 576px) {
+    #tech-globe {
+        height: 320px;
+    }
+
+    .tech-icon img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .tech-icon span {
+        font-size: 9px;
+    }
+}
+
+/* Globe: icons only, like a floating sphere */
+.tech-icon span {
+    display: none;
+}
+
+#tech-globe {
+    overflow: visible;
+}
+
+/* Projects / Gallery */
+.gallery-row {
+    margin-bottom: 50px;
+}
+
+.gallery-row h3 {
+    font-size: 22px;
+    color: #c4b5fd;
+}
+
+.gallery-row p {
+    color: #b8b6c8;
+}
+
+.gallery-img {
+    border-radius: 16px;
+    border: 1px solid #8b5cf6;
+    box-shadow: 0 0 30px #8b5cf625;
+    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+    transition: 0.3s ease;
+}
+
+.gallery-img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 40px #8b5cf655;
+}
+
+.link-img {
+    border-radius: 50%;
+}
+
+.email-text {
+    color: #a5a3b5;
+    font-size: 14px;
+}
+
+footer {
+    border-top: 1px solid #27243b;
+    color: #6b6880;
+    font-size: 13px;
+}
+
+/* Project cards */
+.project-tag {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+}
+
+.project-text {
+    max-width: 620px;
+}
+
+.hero-description strong,
+.hero-description em {
+    color: #e9e3ff;
+}
+
+/* "Self-taught" badge on the cybersecurity card */
+.learning-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #c4b5fd;
+    border: 1px solid #8b5cf6;
+    border-radius: 20px;
+    padding: 2px 12px;
+    margin-bottom: 12px;
+}
+
+
+/* ===== Projects ===== */
+.project-row { margin-bottom: 60px; }
+.project-row h3 { font-size: 24px; margin-bottom: 8px; }
+.project-tag { color: #a78bfa; font-size: 12px; font-weight: 600; letter-spacing: 2px; margin-bottom: 6px; }
+.project-text { max-width: 620px; }
+.project-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    border: 1px solid rgba(167, 139, 250, 0.5);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+.project-img:hover { transform: scale(1.03); }
+.link-img { border-radius: 50%; }
